@@ -188,4 +188,54 @@ section p {
         margin: 12px 0;
     }
 
+    /* Contact Form Styling */
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 650px;
+    margin: 20px auto 0;
+}
+
+#contact-form label {
+    color: #d5e2ec;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #31516b;
+    border-radius: 8px;
+    background-color: #071525;
+    color: white;
+    font: inherit;
+}
+
+#contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: 2px solid #00bfa6;
+    border-color: #00bfa6;
+}
+
+#contact-form button {
+    align-self: flex-start;
+    background-color: #00bfa6;
+    color: #071525;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #00d6b2;
 }
