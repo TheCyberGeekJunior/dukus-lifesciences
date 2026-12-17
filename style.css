@@ -205,6 +205,7 @@ section p {
 
 #contact-form input,
 #contact-form textarea {
+    background: #071525 !important;
     width: 100%;
     padding: 12px 14px;
     border: 1px solid #31516b;
